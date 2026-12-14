@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | NovaEdge Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Nova<span>Edge</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>About Us</h1>
+        <p>Learn more about our story, values, and the team driving results for our clients.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid-2">
+        <div>
+          <h2 style="font-size: 2rem; margin-bottom: 1rem;">Built for Clarity, Speed, and Results</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1rem;">
+            Founded with a simple mission, NovaEdge bridges the gap between big-picture strategy and hands-on execution. We don't believe in bloated timelines or unnecessary complexity.
+          </p>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+            Whether you're launching a new venture or modernizing existing operations, our team works alongside yours from day one to deliver measurable impact.
+          </p>
+          <a href="contact.html" class="btn btn-primary">Work With Us</a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <h3>98%</h3>
+            <p>Client Satisfaction</p>
+          </div>
+          <div class="stat-box">
+            <h3>120+</h3>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="stat-box">
+            <h3>3.5x</h3>
+            <p>Average ROI</p>
+          </div>
+          <div class="stat-box">
+            <h3>24/7</h3>
+            <p>Dedicated Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Core Values</h2>
+          <p>The principles that guide every project we take on.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon-box">🎯</div>
+            <h3>Outcome Focused</h3>
+            <p>We measure success by real business growth, not just hours logged or deliverables shipped.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">🤝</div>
+            <h3>Radical Transparency</h3>
+            <p>Clear communication, honest timelines, and straightforward pricing with zero surprises.</p>
+          </div>
+          <div class="card">
+            <div class="icon-box">💡</div>
+            <h3>Practical Innovation</h3>
+            <p>We adopt modern tools only when they genuinely solve a problem and make your team faster.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> NovaEdge Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('active');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
